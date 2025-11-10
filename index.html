@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Random Neon Shapes</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: radial-gradient(circle at top, #151c35 0, #050811 55%, #000 100%);
+      color: #f7f7ff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px;
+      gap: 32px;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #76c5ff;
+      text-align: center;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      max-width: 520px;
+      text-align: center;
+      color: #9aa4c6;
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 18px;
+      width: 100%;
+      max-width: 880px;
+      margin-top: 10px;
+    }
+
+    .card {
+      position: relative;
+      padding: 16px 14px 18px;
+      border-radius: 18px;
+      background: rgba(10, 16, 40, 0.98);
+      border: 1px solid rgba(118, 197, 255, 0.14);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.9);
+      overflow: hidden;
+      transition: all 0.22s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 55px rgba(0, 0, 0, 0.9);
+      border-color: rgba(118, 197, 255, 0.35);
+    }
+
+    .label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #5ba8ff;
+      opacity: 0.9;
+    }
+
+    .value {
+      font-size: 1.9rem;
+      margin: 6px 0 0;
+      font-weight: 600;
+      color: #fdfdfd;
+    }
+
+    .tiny {
+      font-size: 0.75rem;
+      color: #7b86a8;
+      margin-top: 4px;
+    }
+
+    .blob {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 20% 0, #76c5ff, transparent 70%);
+      opacity: 0.14;
+      filter: blur(0.2px);
+      pointer-events: none;
+    }
+
+    .blob.blob-1 { top: -18px; right: -12px; }
+    .blob.blob-2 { bottom: -16px; left: -10px; }
+    .blob.blob-3 { top: -26px; left: 36%; }
+    .blob.blob-4 { bottom: -25px; right: 10%; }
+
+    .footer {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #4f5a7a;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(118, 197, 255, 0.28);
+      font-size: 0.6rem;
+      margin-top: 8px;
+      color: #9bb6ff;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #76c5ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Random Neon Shape Metrics</h1>
+  <p class="subtitle">
+    A meaningless dashboard for a universe that does not exist — displaying
+    live metrics for triangles, circles, squares, and one confused polygon.
+  </p>
+
+  <section class="grid">
+    <article class="card">
+      <div class="blob blob-1"></div>
+      <span class="label">Triangle Flux</span>
+      <div class="value">73.4%</div>
+      <p class="tiny">Stability: mildly dramatic.</p>
+      <div class="tag">
+        <span class="dot"></span> acute-only mode
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="blob blob-2"></div>
+      <span class="label">Circle Loop Count</span>
+      <div class="value">∞</div>
+      <p class="tiny">It tried to stop once. It failed.</p>
+      <div class="tag">
+        <span class="dot"></span> orbiting silently
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="blob blob-3"></div>
+      <span class="label">Square Alignment</span>
+      <div class="value">99.2%</div>
+      <p class="tiny">Corners reported “feeling sharp.”</p>
+      <div class="tag">
+        <span class="dot"></span> gridlocked
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="blob blob-4"></div>
+      <span class="label">Polygon Mystery</span>
+      <div class="value">7 sides</div>
+      <p class="tiny">No one remembers approving this.</p>
+      <div class="tag">
+        <span class="dot"></span> chaos enabled
+      </div>
+    </article>
+  </section>
+
+  <p class="footer">
+    Generated randomly. Means nothing. Looks important.
+  </p>
+</body>
+</html>
